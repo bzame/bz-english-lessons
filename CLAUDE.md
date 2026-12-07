@@ -2,7 +2,7 @@
 
 Teaching workspace for the `/teach` skill: English lessons built from the `en-fb` coaching log. **Public** (to be shown on bzame.github.io as a portfolio project): treat everything committed as public, history included.
 
-- Remote: none yet. Planned: `https://bzame@github.com/bzame/bz-english-lessons.git` (personal account `bzame`, public). Commits use `bzame@users.noreply.github.com` (no ID prefix); check `git config user.email` before the first commit.
+- Remote: `https://github.com/bzame/bz-english-lessons` (personal account `bzame`, public; on a two-account host keep `bzame@` in the remote URL). Commits use `bzame@users.noreply.github.com` (no ID prefix); check `git config user.email` before committing.
 - `_claude/` is gitignored (memory and handoffs).
 
 ## Rules
@@ -14,12 +14,12 @@ Teaching workspace for the `/teach` skill: English lessons built from the `en-fb
 
 ## State (2026-12-07)
 
-Workspace drafted and committed (mission, first diagnostic, 15-lesson plan, learning record 0001, resources). No lessons yet; no remote: the repo exists only on MA-ZAMENGO01.
+Workspace drafted and committed (mission, first diagnostic, 15-lesson plan, learning record 0001, resources). No lessons yet; published on GitHub.
 
 ## Next
 
-1. Bruno reviews MISSION.md and PLAN.md.
-2. Create the public GitHub repo and push (Bruno's call), then clone on the other hosts.
+1. First thing in the next session: ask Bruno to approve or change MISSION.md and PLAN.md.
+2. Clone on the other hosts.
 3. Run `/teach` here for lesson 1; build `assets/` (shared stylesheet, quiz widget) with it.
 4. Site: add a project page in `bzame-site` (not cloned on the work laptop); decide whether lessons are served by GitHub Pages from this repo or mounted into the site.
 5. Early January 2027: second diagnostic.
